@@ -1,0 +1,31 @@
+[
+  {
+    "Id": "S1",
+    "Name": "Chaya Azran",
+    "Email": "chaya@example.com",
+    "Age": 27,
+    "Password": "1234",
+    "StudentNumber": "207322652",
+    "Track": "Software Engineering",
+    "TotalCredits": 84,
+    "CurrentCourses": [
+      "CS101",
+      "CS204",
+      "STAT110"
+    ]
+  },
+  {
+    "Id": "S2",
+    "Name": "Ido Levi",
+    "Email": "ido@example.com",
+    "Age": 26,
+    "Password": "2222",
+    "StudentNumber": "A12345",
+    "Track": "Information Systems",
+    "TotalCredits": 72,
+    "CurrentCourses": [
+      "CS101",
+      "DB210"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "Name": "Intro to CS",
+    "Code": "CS101",
+    "Credits": 5,
+    "Students": [
+      "S1",
+      "S2"
+    ]
+  },
+  {
+    "Name": "Algorithms II",
+    "Code": "CS204",
+    "Credits": 4,
+    "Students": [
+      "S1"
+    ]
+  },
+  {
+    "Name": "Databases",
+    "Code": "DB210",
+    "Credits": 3,
+    "Students": [
+      "S2"
+    ]
+  },
+  {
+    "Name": "Statistics",
+    "Code": "STAT110",
+    "Credits": 3,
+    "Students": [
+      "S1"
+    ]
+  }
+]

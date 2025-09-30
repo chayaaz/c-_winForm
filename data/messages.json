@@ -1,0 +1,26 @@
+[
+  {
+    "From": "S2",
+    "To": "S1",
+    "Body": "Welcome to the semester!",
+    "SentAt": "2025-09-01T08:30:00",
+    "Starred": true,
+    "Important": false
+  },
+  {
+    "From": "S1",
+    "To": "S2",
+    "Body": "Thanks! You too :)",
+    "SentAt": "2025-09-01T09:00:00",
+    "Starred": false,
+    "Important": false
+  },
+  {
+    "From": "S2",
+    "To": "S1",
+    "Body": "Reminder: HW1 due next week.",
+    "SentAt": "2025-09-05T10:00:00",
+    "Starred": false,
+    "Important": true
+  }
+]
